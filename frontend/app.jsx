@@ -4,6 +4,7 @@ const app = () => {
   return (
     <div>
       hello from frontend
+      <div>my second command</div>
     </div>
   )
 }
